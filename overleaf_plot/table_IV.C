@@ -113,7 +113,7 @@ void plot_table_IV(){
         PreShSum_hist->Scale(0.667);
 	double preshower_rate_pip = PreShSum_hist->Integral()/303.9;
         PreShSum_pi0_hist->Scale(0.667);
-	double preshower_rate_pi0 = PReShSum_pi0_hist->Integral()/303.9;
+	double preshower_rate_pi0 = PreShSum_pi0_hist->Integral()/303.9;
 	double preshower_rate_eAll = PreShSum_eAll_hist->Integral()/303.9;
 	double preshower_rate_BT = PreShSum_BT_hist->Integral()/303.9;
         cout<<"preShower_rate_electron="<<"  "<<preshower_rate_eAll<<"kHZ/cm2 "<<"preShower_rate_pim="<<"  "<<preshower_rate_pim<<"kHZ/cm2 "<<"preShower_rate_pip="<<" "<<preshower_rate_pip<<"kHZ/cm2 "<<"preshower_rate_pim0="<<" "<<preshower_rate_pi0<<"kHZ/cm2 "<<"preShower_rate_EM="<<" "<<preshower_rate_BT<<"kHZ/cm2 " <<endl;
