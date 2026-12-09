@@ -93,15 +93,6 @@ void plot_table_IV(){
 	TH1F *SC_D_pi0_hist = (TH1F*)gROOT->FindObject("SC_D_sum_pi0");
         tree_eAll->Draw("SC_D_Eendsum>>SC_D_sum_eAll(100,0,4000)","rate*(SC_D_Eendsum>2.72)","goff");
 	TH1F *SC_D_eAll_hist = (TH1F*)gROOT->FindObject("SC_D_sum_eAll");
-	TCanvas *c[10];
-	c[0] = new TCanvas("c[0]","c[0]",1000,1000);
-	gPad->SetGridx();
-	gPad->SetGridy();
-	gPad->SetLogy();
-        ShowerSum_pim_hist->SetLineColor(6);
-        ShowerSum_pim_hist->SetTitle("ShowerSum ");
-        ShowerSum_pim_hist->GetXaxis()->SetTitle("ShowerSum Edep (MeV)");
-        ShowerSum_pim_hist->GetYaxis()->SetTitle("Rate_Hz");
         ShowerSum_pim_hist->Scale(0.667);
         //ShowerSum_pim_hist->Draw("HIST");
 	double shower_rate_pim = ShowerSum_pim_hist->Integral();
@@ -110,10 +101,50 @@ void plot_table_IV(){
 	double shower_rate_pip = ShowerSum_hist->Integral();
         ShowerSum_pi0_hist->Scale(0.667);
         //ShowerSum_pi0_hist->Draw("same HIST");
-	double shower_rate_pi0 = ShowerSum_hist->Integral();
+	double shower_rate_pi0 = ShowerSum_pi0_hist->Integral();
       //  ShowerSum_eAll_hist->Draw("same HIST");
 	double shower_rate_eAll = ShowerSum_eAll_hist->Integral();
  	//ShowerSum_BT_hist->Draw("same HIST");
 	double shower_rate_BT = ShowerSum_BT_hist->Integral();
         cout<<"Shower_rate_electron="<<"  "<<shower_rate_eAll<<"Shower_rate_pim="<<"  "<<shower_rate_pim<<"Shower_rate_pip="<<" "<<shower_rate_pip<<"shower_rate_pim0="<<" "<<shower_rate_pi0<<"Shower_rate_EM="<<" "<<shower_rate_BT <<endl;
+//preshower
+	PreShSum_pim_hist->Scale(0.667);
+	double preshower_rate_pim = PreShSum_pim_hist->Integral();
+        PreShSum_hist->Scale(0.667);
+	double preshower_rate_pip = PreShSum_hist->Integral();
+        PreShSum_pi0_hist->Scale(0.667);
+	double preshower_rate_pi0 = PReShSum_pi0_hist->Integral();
+	double preshower_rate_eAll = PreShSum_eAll_hist->Integral();
+	double preshower_rate_BT = PreShSum_BT_hist->Integral();
+        cout<<"preShower_rate_electron="<<"  "<<preshower_rate_eAll<<"preShower_rate_pim="<<"  "<<preshower_rate_pim<<"preShower_rate_pip="<<" "<<preshower_rate_pip<<"preshower_rate_pim0="<<" "<<preshower_rate_pi0<<"preShower_rate_EM="<<" "<<preshower_rate_BT <<endl;
+//SC_A
+        SC_A_pim_hist->Scale(0.667);
+	double SC_A_rate_pim = SC_A_pim_hist->Integral();
+        SC_A_hist->Scale(0.667);
+	double SC_A_rate_pip = SC_A_hist->Integral();
+        SC_A_pi0_hist->Scale(0.667);
+	double SC_A_rate_pi0 = SC_A_pi0_hist->Integral();
+	double SC_A_rate_eAll = SC_A_eAll_hist->Integral();
+	double SC_A_rate_BT = SC_A_BT_hist->Integral();
+        cout<<"SC_A_rate_electron="<<"  "<<SC_A_rate_eAll<<"SC_A_rate_pim="<<"  "<<SC_A_rate_pim<<"SC_A_rate_pip="<<" "<<SC_A_rate_pip<<"SC_A_rate_pim0="<<" "<<SC_A_rate_pi0<<"SC_A_rate_EM="<<" "<<SC_A_rate_BT <<endl;
+//SC_B
+        SC_B_pim_hist->Scale(0.667);
+	double SC_B_rate_pim = SC_B_pim_hist->Integral();
+        SC_B_hist->Scale(0.667);
+	double SC_B_rate_pip = SC_B_hist->Integral();
+        SC_B_pi0_hist->Scale(0.667);
+	double SC_B_rate_pi0 = SC_B_pi0_hist->Integral();
+	double SC_B_rate_eAll = SC_B_eAll_hist->Integral();
+	double SC_B_rate_BT = SC_B_BT_hist->Integral();
+        cout<<"SC_B_rate_electron="<<"  "<<SC_B_rate_eAll<<"SC_B_rate_pim="<<"  "<<SC_B_rate_pim<<"SC_B_rate_pip="<<" "<<SC_B_rate_pip<<"SC_B_rate_pim0="<<" "<<SC_B_rate_pi0<<"SC_B_rate_EM="<<" "<<SC_B_rate_BT <<endl;
+//SC_D
+        SC_D_pim_hist->Scale(0.667);
+	double SC_D_rate_pim = SC_D_pim_hist->Integral();
+        SC_D_hist->Scale(0.667);
+	double SC_D_rate_pip = SC_D_hist->Integral();
+        SC_D_pi0_hist->Scale(0.667);
+	double SC_D_rate_pi0 = SC_D_pi0_hist->Integral();
+	double SC_D_rate_eAll = SC_D_eAll_hist->Integral();
+	double SC_D_rate_BT = SC_D_BT_hist->Integral();
+        cout<<"SC_D_rate_electron="<<"  "<<SC_D_rate_eAll<<"SC_D_rate_pim="<<"  "<<SC_D_rate_pim<<"SC_D_rate_pip="<<" "<<SC_D_rate_pip<<"SC_D_rate_pim0="<<" "<<SC_D_rate_pi0<<"SC_D_rate_EM="<<" "<<SC_D_rate_BT <<endl;
 }
